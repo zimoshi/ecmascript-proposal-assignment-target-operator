@@ -1,0 +1,1 @@
+# ecmascript-proposal-assignment-target-operator
